@@ -1,0 +1,440 @@
+{% extends 'base.html' %}
+
+{% block title %}Novo Farol da Barra — Restaurante & Delivery | São Paulo{% endblock %}
+
+{% block body %}
+
+<!-- ===================== NAVBAR ===================== -->
+<nav id="navbar" class="navbar">
+    <div class="container nav-container">
+        <a href="#hero" class="nav-logo">
+            <span class="logo-icon"><i class="fas fa-landmark"></i></span>
+            <span class="logo-text">Novo Farol<span class="gold"> da Barra</span></span>
+        </a>
+        <ul id="nav-links" class="nav-links">
+            <li><a href="#hero">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#cardapio">Cardápio</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+            <li><a href="#informacoes">Informações</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+        <a href="https://wa.me/{{ info.whatsapp }}?text=Olá! Gostaria de fazer um pedido." target="_blank"
+            class="nav-cta"><i class="fab fa-whatsapp"></i> Pedir Agora</a>
+        <button id="mobile-toggle" class="mobile-toggle" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="hero-particles"></div>
+    <div class="container hero-content reveal">
+        <span class="hero-badge"><i class="fas fa-star"></i> Restaurante & Delivery</span>
+        <h1>Novo Farol<span class="gold"> da Barra</span></h1>
+        <p class="hero-subtitle" id="hero-typing">Comida caseira com sabor de verdade</p>
+        <div class="hero-divider">
+            <span class="divider-line"></span>
+            <i class="fas fa-utensils"></i>
+            <span class="divider-line"></span>
+        </div>
+        <div class="hero-btns">
+            <a href="#cardapio" class="btn btn-primary" id="btn-cardapio">
+                <i class="fas fa-book-open"></i> Ver Cardápio
+            </a>
+            <a href="https://wa.me/{{ info.whatsapp }}?text=Olá! Gostaria de fazer um pedido." target="_blank"
+                class="btn btn-outline" id="btn-pedir">
+                <i class="fab fa-whatsapp"></i> Pedir pelo WhatsApp
+            </a>
+        </div>
+    </div>
+    <div class="hero-scroll">
+        <a href="#sobre"><i class="fas fa-chevron-down"></i></a>
+    </div>
+</section>
+
+<!-- ===================== SOBRE ===================== -->
+<section id="sobre" class="section sobre">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag"><i class="fas fa-heart"></i> Nossa História</span>
+            <h2>Sobre o <span class="gold">Novo Farol da Barra</span></h2>
+            <p class="section-desc">Comida caseira feita com carinho, sabor que conquista e preço que cabe no bolso.</p>
+        </div>
+        <div class="sobre-grid">
+            <div class="sobre-img reveal">
+                <div class="sobre-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80"
+                        alt="Interior aconchegante do Novo Farol da Barra">
+                    <div class="sobre-img-badge">
+                        <span class="badge-year">DESDE</span>
+                        <span class="badge-number">2020</span>
+                    </div>
+                </div>
+            </div>
+            <div class="sobre-text reveal">
+                <h3>Sabor caseiro com <span class="gold">qualidade</span></h3>
+                <p>O Novo Farol da Barra é o restaurante do bairro que virou referência em comida caseira bem feita. Com
+                    pratos fartos, tempero que lembra a comida da vovó e preço justo, conquistamos o coração da
+                    comunidade do Sítio do Piqueri e região.</p>
+                <p>Nosso cardápio é pensado para oferecer variedade todos os dias da semana, com opções que vão desde a
+                    clássica feijoada até pratos especiais como rabada e virado à paulista. Também contamos com delivery
+                    rápido e prático via iFood!</p>
+                <div class="sobre-features">
+                    <div class="sobre-feature">
+                        <i class="fas fa-fire"></i>
+                        <span>Comida Caseira</span>
+                    </div>
+                    <div class="sobre-feature">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span>Preço Acessível</span>
+                    </div>
+                    <div class="sobre-feature">
+                        <i class="fas fa-motorcycle"></i>
+                        <span>Delivery via iFood</span>
+                    </div>
+                    <div class="sobre-feature">
+                        <i class="fas fa-wifi"></i>
+                        <span>Wi-Fi Gratuito</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== STATS ===================== -->
+<section class="section stats-section">
+    <div class="container">
+        <div class="stats-grid reveal">
+            <div class="stat-card">
+                <i class="fas fa-users"></i>
+                <span class="counter" data-target="5000" data-suffix="+">0</span>
+                <p>Clientes Satisfeitos</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-utensils"></i>
+                <span class="counter" data-target="30" data-suffix="+">0</span>
+                <p>Pratos no Cardápio</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-clock"></i>
+                <span class="counter" data-target="7" data-suffix="">0</span>
+                <p>Dias por Semana</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-star"></i>
+                <span class="counter" data-target="5" data-suffix="★">0</span>
+                <p>Nota dos Clientes</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== DIFERENCIAIS ===================== -->
+<section class="section diferenciais">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag"><i class="fas fa-crown"></i> Por que nos escolher</span>
+            <h2>Nossos <span class="gold">Diferenciais</span></h2>
+        </div>
+        <div class="diff-grid">
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-fire"></i></div>
+                <h4>Comida Caseira</h4>
+                <p>Tempero de verdade, feito com carinho como se fosse na casa da vovó. Pratos fartos e saborosos.</p>
+            </div>
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-tag"></i></div>
+                <h4>Preço Justo</h4>
+                <p>Comida de qualidade com preço acessível. Aqui você come bem sem pesar no bolso.</p>
+            </div>
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-motorcycle"></i></div>
+                <h4>Delivery Rápido</h4>
+                <p>Peça pelo iFood ou WhatsApp e receba na sua porta com agilidade e comida quentinha.</p>
+            </div>
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-smile"></i></div>
+                <h4>Atendimento Nota 10</h4>
+                <p>Nossa equipe te recebe com simpatia e atenção. Aqui você é tratado como família.</p>
+            </div>
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-wheelchair"></i></div>
+                <h4>Acessibilidade Total</h4>
+                <p>Espaço adaptado com acessibilidade completa para cadeirantes e deficientes auditivos.</p>
+            </div>
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-child"></i></div>
+                <h4>Ambiente Familiar</h4>
+                <p>Espaço acolhedor para toda a família. Ambiente tranquilo e perfeito para um almoço em grupo.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== CARDÁPIO SEMANAL ===================== -->
+<section id="cardapio" class="section cardapio">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag"><i class="fas fa-book-open"></i> Prato Feito do Dia</span>
+            <h2>Cardápio <span class="gold">Semanal</span></h2>
+            <p class="section-desc">Confira as opções de Prato Feito para cada dia da semana. Sempre fresquinho e bem
+                servido!</p>
+        </div>
+        <div class="cardapio-semanal-grid">
+            {% for dia in cardapio %}
+            <div class="dia-card reveal">
+                <div class="dia-card-header">
+                    <i class="fas {{ dia.icone }}"></i>
+                    <h4>{{ dia.dia }}</h4>
+                </div>
+                <ul class="dia-pratos">
+                    {% for prato in dia.pratos %}
+                    <li><i class="fas fa-check-circle"></i> {{ prato }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endfor %}
+        </div>
+        <div class="cardapio-cta reveal">
+            <p><i class="fas fa-phone-alt"></i> Ligue e faça seu pedido: <strong>{{ info.telefone }}</strong> ou
+                <strong>{{ info.telefone_fixo }}</strong></p>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== AVALIAÇÕES ===================== -->
+<section id="avaliacoes" class="section avaliacoes">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag"><i class="fas fa-comment-dots"></i> Depoimentos</span>
+            <h2>O que dizem nossos <span class="gold">Clientes</span></h2>
+        </div>
+        <div class="reviews-wrapper reveal">
+            <button id="review-prev" class="review-arrow review-prev" aria-label="Anterior"><i
+                    class="fas fa-chevron-left"></i></button>
+            <div class="reviews-viewport">
+                <div class="reviews-track" id="review-track">
+                    {% for av in avaliacoes %}
+                    <div class="review-card">
+                        <div class="review-stars">
+                            {% for i in range(av.nota) %}
+                            <i class="fas fa-star"></i>
+                            {% endfor %}
+                            {% for i in range(5 - av.nota) %}
+                            <i class="far fa-star"></i>
+                            {% endfor %}
+                        </div>
+                        <p class="review-text">"{{ av.texto }}"</p>
+                        <div class="review-meta">
+                            <span class="review-tipo"><i class="fas fa-utensils"></i> {{ av.tipo }}</span>
+                            {% if av.notas %}
+                            <div class="review-notas-detail">
+                                <span>Comida: {% for i in range(av.notas.comida) %}<i
+                                        class="fas fa-star small-star"></i>{% endfor %}</span>
+                                <span>Serviço: {% for i in range(av.notas.servico) %}<i
+                                        class="fas fa-star small-star"></i>{% endfor %}</span>
+                                <span>Ambiente: {% for i in range(av.notas.ambiente) %}<i
+                                        class="fas fa-star small-star"></i>{% endfor %}</span>
+                            </div>
+                            {% endif %}
+                        </div>
+                        <div class="review-author">
+                            <div class="review-avatar"><i class="fas fa-user"></i></div>
+                            <div>
+                                <strong>{{ av.nome }}</strong>
+                                <span>{{ av.data }}</span>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            <button id="review-next" class="review-arrow review-next" aria-label="Próximo"><i
+                    class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="review-dots">
+            {% for av in avaliacoes %}
+            <button class="review-dot {% if loop.first %}active{% endif %}"
+                aria-label="Avaliação {{ loop.index }}"></button>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- ===================== INFORMAÇÕES ===================== -->
+<section id="informacoes" class="section informacoes">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag"><i class="fas fa-info-circle"></i> Saiba Mais</span>
+            <h2>Horários & <span class="gold">Informações</span></h2>
+        </div>
+        <div class="info-main-grid reveal">
+            <!-- Horários -->
+            <div class="info-block">
+                <h3><i class="fas fa-clock"></i> Horário de Atendimento</h3>
+                <ul class="horarios-lista">
+                    {% for h in info.horarios %}
+                    <li><strong>{{ h.dia }}</strong><span>{{ h.hora }}</span></li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <!-- Acessibilidade -->
+            <div class="info-block">
+                <h3><i class="fas fa-wheelchair"></i> Acessibilidade</h3>
+                <ul class="info-tags-list">
+                    {% for a in info.acessibilidade %}
+                    <li><i class="fas {{ a.icone }}"></i> {{ a.texto }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <!-- Opções de Serviço -->
+            <div class="info-block">
+                <h3><i class="fas fa-concierge-bell"></i> Opções de Serviço</h3>
+                <ul class="info-tags-list">
+                    {% for s in info.servicos %}
+                    <li><i class="fas {{ s.icone }}"></i> {{ s.texto }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <!-- Opções do Menu -->
+            <div class="info-block">
+                <h3><i class="fas fa-glass-cheers"></i> Opções no Menu</h3>
+                <ul class="info-tags-list">
+                    {% for o in info.opcoes_menu %}
+                    <li><i class="fas {{ o.icone }}"></i> {{ o.texto }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <!-- Comodidades -->
+            <div class="info-block">
+                <h3><i class="fas fa-couch"></i> Comodidades & Ambiente</h3>
+                <ul class="info-tags-list">
+                    {% for c in info.comodidades %}
+                    <li><i class="fas {{ c.icone }}"></i> {{ c.texto }}</li>
+                    {% endfor %}
+                    {% for a in info.ambiente %}
+                    <li><i class="fas {{ a.icone }}"></i> {{ a.texto }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <!-- Pagamentos & Público -->
+            <div class="info-block">
+                <h3><i class="fas fa-credit-card"></i> Pagamentos & Público</h3>
+                <ul class="info-tags-list">
+                    {% for p in info.pagamentos %}
+                    <li><i class="fas {{ p.icone }}"></i> {{ p.texto }}</li>
+                    {% endfor %}
+                    {% for p in info.publico %}
+                    <li><i class="fas {{ p.icone }}"></i> {{ p.texto }}</li>
+                    {% endfor %}
+                    {% for c in info.criancas %}
+                    <li><i class="fas {{ c.icone }}"></i> {{ c.texto }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== CONTATO ===================== -->
+<section id="contato" class="section contato">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag"><i class="fas fa-map-marker-alt"></i> Fale Conosco</span>
+            <h2>Entre em <span class="gold">Contato</span></h2>
+        </div>
+        <div class="contato-grid reveal">
+            <a href="https://wa.me/{{ info.whatsapp }}?text=Olá! Gostaria de fazer um pedido." target="_blank"
+                class="contato-card" id="contato-whatsapp">
+                <i class="fab fa-whatsapp"></i>
+                <h4>WhatsApp</h4>
+                <p>{{ info.telefone }}</p>
+            </a>
+            <a href="{{ info.instagram_url }}" target="_blank" class="contato-card" id="contato-instagram">
+                <i class="fab fa-instagram"></i>
+                <h4>Instagram</h4>
+                <p>{{ info.instagram }}</p>
+            </a>
+            <a href="tel:+551122429812" class="contato-card" id="contato-telefone">
+                <i class="fas fa-phone-alt"></i>
+                <h4>Telefone Fixo</h4>
+                <p>{{ info.telefone_fixo }}</p>
+            </a>
+            <div class="contato-card" id="contato-endereco">
+                <i class="fas fa-map-marker-alt"></i>
+                <h4>Endereço</h4>
+                <p>{{ info.endereco }}</p>
+            </div>
+        </div>
+        <!-- Mapa -->
+        <div class="mapa-wrapper reveal">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.5!2d-46.6!3d-23.48!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDI4JzQ4LjAiUyA0NsKwMzYnMDAuMCJX!5e0!3m2!1spt-BR!2sbr!4v1"
+                width="100%" height="350" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" title="Localização Novo Farol da Barra">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="#hero" class="nav-logo footer-logo">
+                    <span class="logo-icon"><i class="fas fa-landmark"></i></span>
+                    <span class="logo-text">Novo Farol<span class="gold"> da Barra</span></span>
+                </a>
+                <p>Restaurante & Delivery. Comida caseira com sabor de verdade no coração do Sítio do Piqueri.</p>
+                <div class="footer-socials">
+                    <a href="{{ info.instagram_url }}" target="_blank" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/{{ info.whatsapp }}" target="_blank" aria-label="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links-group">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#cardapio">Cardápio</a></li>
+                    <li><a href="#avaliacoes">Avaliações</a></li>
+                    <li><a href="#informacoes">Informações</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-group">
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="https://wa.me/{{ info.whatsapp }}" target="_blank">Delivery</a></li>
+                    <li><a href="{{ info.instagram_url }}" target="_blank">Instagram</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-group">
+                <h4>Contato</h4>
+                <ul class="footer-contact-list">
+                    <li><i class="fas fa-map-marker-alt"></i> Av. Antonelo da Messina, 605</li>
+                    <li><i class="fas fa-mobile-alt"></i> {{ info.telefone }}</li>
+                    <li><i class="fas fa-phone"></i> {{ info.telefone_fixo }}</li>
+                    <li><i class="fab fa-instagram"></i> {{ info.instagram }}</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Novo Farol da Barra. Todos os direitos reservados.</p>
+            <p>Feito com <i class="fas fa-heart" style="color:#d4a44a;"></i> para amantes da boa comida.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Back to top -->
+<button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+{% endblock %}
